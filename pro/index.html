@@ -29,7 +29,7 @@ table{width:100%;background:#fff;border-radius:16px;border-collapse:collapse;fon
 <div class="caja gracias"><h2>¡Estás <em>dentro</em> de la lista!</h2><p>Te he mandado un correo. Pronto te cuento las fechas.</p></div>
 </main>
 <script>
-const ENDPOINT='PEGA_AQUI_LA_URL';
+const ENDPOINT='https://script.google.com/macros/s/AKfycbzPNO1Ogk3IU7ZBvGB0-Vhs2D1vsHA6k__hHKsegoML5BYZaI59tmVXPGEPtZm1RaIb_g/exec';
 function vista(){const p=location.hash==='#preventa';document.getElementById('preventa').hidden=!p;document.getElementById('guia').hidden=p;scrollTo(0,0)}
 addEventListener('hashchange',vista);vista();
 document.querySelectorAll('form').forEach(f=>f.addEventListener('submit',async e=>{
